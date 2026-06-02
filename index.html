@@ -1,37 +1,39 @@
 <!DOCTYPE html>
 <html lang="ja">
-
 <head>
-  <meta charset="utf-8">
-  <title>アカウント登録とログイン</title>
-  <link rel="stylesheet" href="index.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>家族旅行メモ</title>
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-  <h1>市民パレット🎨</h1>
-  <div class="firstPage">
-  <h2>アカウント登録</h2>
-  <form id="registrationForm">
-     <input type="text" id="username" placeholder="ユーザー名" required>
-     <input type="password" id="password" placeholder="パスワード" required>
-     <button type="submit">登録</button>
-  </form>
-  <h2>ログイン</h2>
-  <form id="loginForm">
-     <input type="text" id="loginUsername" placeholder="ユーザー名" required>
-     <input type="password" id="loginPassword" placeholder="パスワード" required>
-     <button type="submit">ログイン</button>
-  </form>
-  </div>
+  <!-- アプリ全体を中央にまとめるための箱です -->
+  <main class="app">
+    <!-- 画面上部に表示するタイトルです -->
+    <h1>家族旅行メモ</h1>
 
+    <!-- 旅行先とメモを入力するフォームです -->
+    <section class="memo-form" aria-labelledby="form-title">
+      <h2 id="form-title">新しいメモを追加</h2>
 
-  <div id="welcomeMessage" style="display: none;">
-    <h3>ようこそ！</h3>
-    <p>ログインに成功しました！</p>
-  </div>
+      <label for="destination">旅行先</label>
+      <input type="text" id="destination" placeholder="例：沖縄" autocomplete="off">
 
-  <script src="index.js"></script>
-  
+      <label for="memo">メモ</label>
+      <textarea id="memo" rows="4" placeholder="例：海で遊ぶ、写真をたくさん撮る"></textarea>
+
+      <button type="button" id="addButton">追加</button>
+    </section>
+
+    <!-- 追加した旅行メモを表示する一覧です -->
+    <section class="memo-list" aria-labelledby="list-title">
+      <h2 id="list-title">メモ一覧</h2>
+      <ul id="memoList">
+        <!-- JavaScriptでここにメモを追加します -->
+      </ul>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
 </body>
-
 </html>
