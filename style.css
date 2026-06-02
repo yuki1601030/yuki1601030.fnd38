@@ -1,0 +1,104 @@
+/* ページ全体の基本設定です */
+body {
+  margin: 0;
+  font-family: "Hiragino Sans", "Yu Gothic", sans-serif;
+  background-color: #f5f7fb;
+  color: #333;
+}
+
+/* アプリの表示幅を整えます */
+.app {
+  width: min(90%, 640px);
+  margin: 40px auto;
+  padding: 24px;
+  background-color: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+/* 画面上部のタイトルです */
+h1 {
+  margin: 0 0 24px;
+  text-align: center;
+  color: #1f6feb;
+}
+
+/* 入力欄と一覧のまとまりに余白をつけます */
+.memo-form,
+.memo-list {
+  margin-top: 24px;
+}
+
+/* 小見出しの見た目を整えます */
+h2 {
+  margin-bottom: 16px;
+  font-size: 20px;
+}
+
+/* ラベルを入力欄の上に表示します */
+label {
+  display: block;
+  margin: 12px 0 6px;
+  font-weight: bold;
+}
+
+/* 旅行先入力欄とメモ入力欄の共通デザインです */
+input,
+textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px;
+  border: 1px solid #c9d1d9;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+/* メモ欄は縦方向だけサイズ変更できるようにします */
+textarea {
+  resize: vertical;
+}
+
+/* 追加ボタンのデザインです */
+button {
+  width: 100%;
+  margin-top: 16px;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background-color: #1f6feb;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* ボタンにマウスを乗せたときの色です */
+button:hover {
+  background-color: #185abc;
+}
+
+/* 一覧の黒い点と左の余白をなくします */
+ul {
+  padding: 0;
+  list-style: none;
+}
+
+/* 追加されたメモ1件分のカードです */
+.memo-item {
+  margin-top: 12px;
+  padding: 16px;
+  border-left: 5px solid #1f6feb;
+  border-radius: 8px;
+  background-color: #eef5ff;
+}
+
+/* 旅行先名を少し目立たせます */
+.memo-item h3 {
+  margin: 0 0 8px;
+}
+
+/* メモ本文の改行を画面にも反映します */
+.memo-item p {
+  margin: 0;
+  white-space: pre-wrap;
+}
